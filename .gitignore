@@ -21,5 +21,4 @@ __pycache__/
 outputs/
 *.png
 *.json
-*.csv
 
