@@ -1,0 +1,25 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env
+.venv/
+
+# Local tooling / IDE
+.cursor/
+.claude/
+
+# Brainstorming artifacts
+.superpowers/
+
+# Outputs / large artifacts
+outputs/
+*.png
+*.json
+*.csv
+
